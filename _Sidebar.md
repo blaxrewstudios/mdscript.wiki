@@ -1,0 +1,1 @@
+[Structure](https://github.com/blaxrewstudios/mdscript/wiki#structure)
