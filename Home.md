@@ -4,9 +4,9 @@
   - ### Main Script
      - #### Creation
      - #### Main Sections
-      - ##### Initialize Section
-        - Classes
-          - Datapack
+       - ##### Initialize Section
+         - Classes
+           - Datapack
              - Documented | Coded | Function/Variable/Method Name
                ---------- | ----- | ------------------------------
                ☐ | 🗹 | Name
