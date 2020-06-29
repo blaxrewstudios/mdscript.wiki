@@ -7,5 +7,5 @@
         - [Engine](https://github.com/blaxrewstudios/mdscript/wiki#engine)
     - [Other Scripts](https://github.com/blaxrewstudios/mdscript/wiki#other-scripts)
       - [Creation](https://github.com/blaxrewstudios/mdscript/wiki#creation-1)
-      - [Implementation of scripts](https://github.com/blaxrewstudios/mdscript/wiki#implementation-of-scripts)
+      - [Implementation](https://github.com/blaxrewstudios/mdscript/wiki#implementation-of-scripts)
     - [Folders | Namespaces](https://github.com/blaxrewstudios/mdscript/wiki#folders)
