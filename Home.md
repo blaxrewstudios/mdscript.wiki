@@ -4,7 +4,7 @@
   - ### Main Script
      - #### __Creation__
      - #### __Main Sections__
-       - <ins>Initialize Section</ins>
+       - #### <ins>Initialize Section</ins>
          - Classes
            - Datapack
 
