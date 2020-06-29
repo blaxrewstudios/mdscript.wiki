@@ -11,10 +11,6 @@
               -----------|-------|-------------------------------
                          |   X   | Name
               -----------|-------|-------------------------------
-            * - [ ] | - [X] | PackFormat
-            * - [ ] | - [X] | Description
-            * - [ ] | - [X] | Version
-            * - [ ] | - [ ] | Icon
       - Engine Section
   - ### Other Scripts
     - Creation
