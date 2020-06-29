@@ -4,7 +4,7 @@
   - ### Main Script
      - __Creation__
      - __Main Sections__
-       - *Initialize Section*
+       - **Initialize Section**
          - Classes
            - Datapack
              - Documented | Coded | Function/Variable/Method Name
@@ -14,7 +14,7 @@
                ☐ | 🗹 | PackFormat
                ☐ | 🗹 | Version
                ☐ | ☐ | Icon
-      ##### - Engine Section
+      - Engine Section
   - ### Other Scripts
      - #### Creation
      - #### Implementation of scripts
