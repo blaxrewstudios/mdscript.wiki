@@ -9,7 +9,7 @@
            - Datapack
              - Documented | Coded | Function/Variable/Method Name
                ---------- | ----- | ------------------------------
-               ---- ☐ ---- | 🗹 | Name
+                   ☐     | 🗹 | Name
                ☐ | 🗹 | Description
                ☐ | 🗹 | PackFormat
                ☐ | 🗹 | Version
