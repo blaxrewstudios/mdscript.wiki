@@ -2,9 +2,9 @@
 
 - ## Structure:
   - ### Main Script
-    #### - Creation
-    #### - Main Sections
-    #####    - Initialize Section
+     - #### Creation
+     - #### Main Sections
+      - ##### Initialize Section
         - Classes
           - Datapack
              - Documented | Coded | Function/Variable/Method Name
@@ -16,10 +16,10 @@
                ☐ | ☐ | Icon
       ##### - Engine Section
   - ### Other Scripts
-    #### - Creation
-    #### - Implementation of scripts
+     - #### Creation
+     - #### Implementation of scripts
   - ### Folders
-    #### - Namespaces
-    #### - Implementation of namespaces
-    #### - 
+     - #### Namespaces
+     - #### Implementation of namespaces
+     - #### 
     
