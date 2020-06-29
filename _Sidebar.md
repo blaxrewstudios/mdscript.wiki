@@ -3,5 +3,6 @@
     - [Main Scipt](https://github.com/blaxrewstudios/mdscript/wiki#main-script)
       - [Creation](https://github.com/blaxrewstudios/mdscript/wiki#creation)
       - [Main Sections](https://github.com/blaxrewstudios/mdscript/wiki#main-sections)
+        - [Initialize](https://github.com/blaxrewstudios/mdscript/wiki#initialize-section)
     - [Other Scripts](https://github.com/blaxrewstudios/mdscript/wiki#other-scripts)
     - [Folders | Namespaces](https://github.com/blaxrewstudios/mdscript/wiki#folders)
