@@ -1,11 +1,11 @@
 #Welcome to the "Minecraft Datapack Script" wiki!
 
-##- Structure:
-  ###- Main Script
+## - Structure:
+  ### - Main Script
   - Other Scripts
     - Creation
     - Implementation of scripts
-  ###- Folders
+  ### - Folders
     - Namespaces
     - Implementation of Namespaces
     - 
