@@ -1,8 +1,8 @@
-#Welcome to the "Minecraft Datapack Script" wiki!
+# Welcome to the "Minecraft Datapack Script" wiki!
 
 ## - Structure:
   ### - Main Script
-  - Other Scripts
+  ### - Other Scripts
     - Creation
     - Implementation of scripts
   ### - Folders
