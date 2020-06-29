@@ -8,8 +8,8 @@
         - Classes
           - Datapack
             * Documented | Coded | Function/Variable/Method Name
-            * -----------|-------|-------------------------------
-            * - [ ] | - [X] | Name
+              -----------|-------|-------------------------------
+                   - [ ] | - [X] | Name
             * - [ ] | - [X] | PackFormat
             * - [ ] | - [X] | Description
             * - [ ] | - [X] | Version
