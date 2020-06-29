@@ -11,8 +11,7 @@
             - PackFormat
             - Description
             - Version
-      - 
-        - 
+      - Engine Section
   - ### Other Scripts
     - Creation
     - Implementation of scripts
