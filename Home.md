@@ -1,6 +1,6 @@
 # Welcome to the "Minecraft Datapack Script" wiki!
 
-- ## Structure:
+- ## Structure
   - ### Main Script
      - #### __Creation__
      - #### __Main Sections__
