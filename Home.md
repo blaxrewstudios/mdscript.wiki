@@ -11,6 +11,7 @@
             - PackFormat
             - Description
             - Version
+            - [ ] Icon
       - Engine Section
   - ### Other Scripts
     - Creation
