@@ -8,7 +8,7 @@
         - Classes
           - Datapack
              - Documented | Coded | Function/Variable/Method Name
-               -----------|-------|-------------------------------
+               ---------- | ----- | ------------------------------
 
       - Engine Section
   - ### Other Scripts
