@@ -4,7 +4,7 @@
   - ### Main Script
      - __Creation__
      - __Main Sections__
-       - **Initialize Section**
+       - _Initialize Section_
          - Classes
            - Datapack
              - Documented | Coded | Function/Variable/Method Name
