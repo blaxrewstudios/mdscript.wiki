@@ -4,7 +4,7 @@
   - ### Main Script
      - #### __Creation__
      - #### __Main Sections__
-       - #### Initialize Section
+       - #### Initialize
          - Classes
            - Datapack
 
@@ -15,7 +15,7 @@
                ☐ | 🗹 | PackFormat
                ☐ | 🗹 | Version
                ☐ | ☐ | Icon
-      - Engine Section
+      - #### Engine
   - ### Other Scripts
      - #### Creation
      - #### Implementation of scripts
