@@ -7,8 +7,8 @@
       - Initialize Section
         - Classes
           - Datapack
-              Documented | Coded | Function/Variable/Method Name
-              -----------|-------|-------------------------------
+             - Documented | Coded | Function/Variable/Method Name
+               -----------|-------|-------------------------------
 
       - Engine Section
   - ### Other Scripts
