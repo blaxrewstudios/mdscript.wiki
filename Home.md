@@ -9,7 +9,7 @@
           - Datapack
              - Documented | Coded | Function/Variable/Method Name
                ---------- | ----- | ------------------------------
-               X | 0 | Name
+               X | - [X] | Name
       - Engine Section
   - ### Other Scripts
     - Creation
