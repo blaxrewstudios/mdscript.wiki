@@ -10,6 +10,10 @@
              - Documented | Coded | Function/Variable/Method Name
                ---------- | ----- | ------------------------------
                ☐ | 🗹 | Name
+               ☐ | 🗹 | Description
+               ☐ | 🗹 | PackFormat
+               ☐ | 🗹 | Version
+               ☐ | ☐ | Icon
       - Engine Section
   - ### Other Scripts
     - Creation
