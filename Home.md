@@ -7,11 +7,12 @@
       - Initialize Section
         - Classes
           - Datapack
-            * - [ ] Name
-            * - [ ] PackFormat
-            * - [ ] Description
-            * - [ ] Version
-            * - [ ] Icon
+            * ----------------------------
+            * - [ ] | - [ ] | Name
+            * - [ ] | - [ ] | PackFormat
+            * - [ ] | - [ ] | Description
+            * - [ ] | - [ ] | Version
+            * - [ ] | - [ ] | Icon
       - Engine Section
   - ### Other Scripts
     - Creation
