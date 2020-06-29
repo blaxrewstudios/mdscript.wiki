@@ -7,6 +7,7 @@
        - <ins>Initialize Section</ins>
          - Classes
            - Datapack
+
              - Documented | Coded | Function/Variable/Method Name
                ---------- | ----- | ------------------------------
                ☐ | 🗹 | Name
