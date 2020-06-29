@@ -2,9 +2,9 @@
 
 - ## Structure:
   - ### Main Script
-     - __Creation__
-     - __Main Sections__
-       - #### <ins>Initialize Section</ins>
+     - #### __Creation__
+     - #### __Main Sections__
+       - <ins>Initialize Section</ins>
          - Classes
            - Datapack
              - Documented | Coded | Function/Variable/Method Name
