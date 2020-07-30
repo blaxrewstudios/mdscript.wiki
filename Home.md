@@ -1,5 +1,5 @@
 # Welcome to the "Minecraft Datapack Script" wiki!
-#MDScript Docs
+# MDScript Docs
 
 - ## Structure
   - ### Main Script
