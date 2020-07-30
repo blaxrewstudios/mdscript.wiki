@@ -1,5 +1,5 @@
 ### Description
-Datapack class is the control class of the datapack creation.
+This used to import or rather referencing other script files.
 
 ### Functions
 Documented | Coded | Function Name | Quick help
