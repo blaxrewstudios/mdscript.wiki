@@ -6,7 +6,7 @@
      - #### __Main Sections__
        - #### Initialize
          - Classes
-           - Datapack
+           - [Datapack](Datapack)
            - ReferenceFile
        - #### Engine
   - ### Other Scripts
