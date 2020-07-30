@@ -2,7 +2,7 @@
 Datapack class is the control class of the datapack creation.
 
 ### Properties
-Documented | Coded | Function/Property/Method Name | d
+Documented | Coded | Function/Property/Method Name | Quick help
 ---------- | ----- | ----------------------------- | ------------
 ☐ | 🗹 | [Name]("#") | The name of the final datapack
 ☐ | 🗹 | [Description](https://github.com/blaxrewstudios/mdscript/wiki/Datapack.Description) | The description of the pack.mcmeta file
