@@ -8,6 +8,3 @@
     - [Other Scripts](https://github.com/blaxrewstudios/mdscript/wiki#other-scripts)
       - [Creation](https://github.com/blaxrewstudios/mdscript/wiki#creation-1)
       - [Implementation](https://github.com/blaxrewstudios/mdscript/wiki#implementation-of-scripts)
-    - [Folders | Namespaces](https://github.com/blaxrewstudios/mdscript/wiki#folders)
-      - [Namespaces](https://github.com/blaxrewstudios/mdscript/wiki#namespaces)
-      - [Implementation](https://github.com/blaxrewstudios/mdscript/wiki#implementation-1)
