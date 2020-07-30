@@ -8,4 +8,4 @@ Documented | Coded | Function/Variable/Method Name
 ☐ | 🗹 | [Description](https://github.com/blaxrewstudios/mdscript/wiki/Datapack.Description)
 ☐ | 🗹 | PackFormat
 ☐ | 🗹 | Version
-[ ] | ☐ | Icon
+☐ | ☐ | Icon
