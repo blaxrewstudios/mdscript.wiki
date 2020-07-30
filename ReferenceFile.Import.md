@@ -3,7 +3,8 @@
 public string **Import(string filePath);**
 
 #### Parameters
--- | --
+Name | Description
+---- | -----------
 filePath | The full file path to the mdscript file
 
 #### Returns
