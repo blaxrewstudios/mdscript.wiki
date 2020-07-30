@@ -15,6 +15,7 @@
                ☐ | 🗹 | PackFormat
                ☐ | 🗹 | Version
                ☐ | ☐ | Icon
+           - ReferenceFile
        - #### Engine
   - ### Other Scripts
      - #### Creation
