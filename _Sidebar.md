@@ -3,7 +3,7 @@
     - [Main Scipt](https://github.com/blaxrewstudios/mdscript/wiki#main-script)
       - [Creation](https://github.com/blaxrewstudios/mdscript/wiki#creation)
       - [Main Sections](https://github.com/blaxrewstudios/mdscript/wiki#main-sections)
-        - [Initialize](https://github.com/blaxrewstudios/mdscript/wiki#initialize-section)
+        - [Initialise](https://github.com/blaxrewstudios/mdscript/wiki#initialize-section)
         - [Engine](https://github.com/blaxrewstudios/mdscript/wiki#engine)
     - [Other Scripts](https://github.com/blaxrewstudios/mdscript/wiki#other-scripts)
       - [Creation](https://github.com/blaxrewstudios/mdscript/wiki#creation-1)
