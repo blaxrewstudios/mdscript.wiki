@@ -11,7 +11,7 @@
              - Documented | Coded | Function/Variable/Method Name
                ---------- | ----- | ------------------------------
                ☐ | 🗹 | [Name]("#")
-               ☐ | 🗹 | Description
+               ☐ | 🗹 | [Description](https://github.com/blaxrewstudios/mdscript/wiki/Datapack.Description)
                ☐ | 🗹 | PackFormat
                ☐ | 🗹 | Version
                ☐ | ☐ | Icon
