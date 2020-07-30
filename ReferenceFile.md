@@ -1,7 +1,7 @@
 ### Description
 Datapack class is the control class of the datapack creation.
 
-### Properties
-Documented | Coded | Function/Property/Method Name | Quick help
+### Functions
+Documented | Coded | Function Name | Quick help
 ---------- | ----- | ----------------------------- | ------------
-☐ | 🗹 | [Import]("#") | Used to reference other script files
+🗹 | 🗹 | [Import]("Reference.Import") | Used to reference other script files
