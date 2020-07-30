@@ -12,8 +12,4 @@
   - ### Other Scripts
      - #### Creation
      - #### Implementation
-  - ### Folders
-     - #### Namespaces
-       - #### Implementation
-     - #### 
     
