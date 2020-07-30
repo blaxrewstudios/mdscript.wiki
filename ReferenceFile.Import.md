@@ -13,4 +13,4 @@ filePath | The full file path to the mdscript file
 #### Description
 References to another .mds or rather .mdscript file.
 
-*accessname* = ReferenceFile.Import("*C:/Users/Admin/Desktop/...*");
+***accessname** = ReferenceFile.Import("**C:/Users/Admin/Desktop/...**");*
