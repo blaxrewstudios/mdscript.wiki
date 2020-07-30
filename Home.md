@@ -4,7 +4,7 @@
   - ### Main Script
      - #### __Creation__
      - #### __Main Sections__
-       - #### Initialize
+       - #### Initialise
          - Classes
            - [Datapack](Datapack)
            - ReferenceFile
